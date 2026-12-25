@@ -1,4 +1,4 @@
 # hello-world
 Github Flow
-# About ne
+# About me
 My name is huan
